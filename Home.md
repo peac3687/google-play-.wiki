@@ -1,0 +1,2 @@
+Welcome to the google-play- wiki!
+The company is selling bad gift cards and selling them to customers and when they don’t work they will not refund the money. I have had 3 different cards go bad and there keep giving me credits under google play . These are gifts for other people , I don’t want a non-transferable credit in google play. I want my money back so i can buy gifts !!!!!
